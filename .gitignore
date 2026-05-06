@@ -1,0 +1,17 @@
+# 忽略所有数据集和输出目录
+data/
+output/
+eval/
+
+# 忽略模型权重和点云文件
+*.pth
+*.pt
+*.ply
+*.ckpt
+
+# 忽略 Python 缓存和编译文件
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
