@@ -1,0 +1,468 @@
+========================================================================================================================
+EXPERIMENT DATA EXTRACTION — FULL DUMP
+========================================================================================================================
+
+========================================================================================================================
+EXPERIMENT: baseline_hook
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  Type: Baseline (no AIAP)
+  lambda_aiap=0, no AIAP loss
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.8420
+  SSIM  = 0.9854
+  LPIPS = 0.01664
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=120.99040, Num. of GS=60993
+  [interpolate set (mode=time)] Test FPS=116.75948, Num. of GS=60993
+  [test set (mode=render, with deform)] Deform rendering speed: 6.30 it/s
+  [pass 2] Deform rendering speed: 6.17 it/s
+  [pass 4] Deform rendering speed: 8.63 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	18m37.969s
+  user	18m48.335s
+  sys	1m24.538s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5915 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_huber_w1.0_delta0.01
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=huber
+  lambda_aiap=1.0
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+  huber_delta=0.01
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.8765
+  SSIM  = 0.9852
+  LPIPS = 0.01707
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=122.39970, Num. of GS=60630
+  [interpolate set (mode=time)] Test FPS=118.61496, Num. of GS=60630
+  [test set (mode=render, with deform)] Deform rendering speed: 5.97 it/s
+  [pass 2] Deform rendering speed: 5.76 it/s
+  [pass 4] Deform rendering speed: 7.69 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	19m5.198s
+  user	19m8.292s
+  sys	1m21.518s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5751 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_huber_w1.0_delta0.01_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=huber
+  lambda_aiap=1.0
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+  huber_delta=0.01
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.7950
+  SSIM  = 0.9852
+  LPIPS = 0.01707
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=122.79051, Num. of GS=60121
+  [interpolate set (mode=time)] Test FPS=118.83676, Num. of GS=60121
+  [test set (mode=render, with deform)] Deform rendering speed: 6.92 it/s
+  [pass 2] Deform rendering speed: 6.83 it/s
+  [pass 4] Deform rendering speed: 8.92 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	19m8.493s
+  user	19m20.125s
+  sys	1m25.409s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5593 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_huber_w20_delta0.001
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=huber
+  lambda_aiap=20
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+  huber_delta=0.001
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.9287
+  SSIM  = 0.9855
+  LPIPS = 0.01642
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=122.46787, Num. of GS=60384
+  [interpolate set (mode=time)] Test FPS=118.52959, Num. of GS=60384
+  [test set (mode=render, with deform)] Deform rendering speed: 6.62 it/s
+  [pass 2] Deform rendering speed: 6.53 it/s
+  [pass 4] Deform rendering speed: 8.27 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	19m10.063s
+  user	19m23.241s
+  sys	1m23.665s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5617 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_l1_k6
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=l1
+  lambda_aiap=unknown(possibly 1.0)
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.6765
+  SSIM  = 0.9854
+  LPIPS = 0.01651
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=105.62312, Num. of GS=58429
+  [interpolate set (mode=time)] Test FPS=100.28334, Num. of GS=58429
+  [test set (mode=render, with deform)] Deform rendering speed: 6.51 it/s
+  [pass 2] Deform rendering speed: 6.70 it/s
+
+--- Training Time (terminal_log.txt) ---
+  No time command output found (log may be truncated)
+  Last tqdm elapsed: 17:30
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 4055 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w1.0
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=1.0
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.8049
+  SSIM  = 0.9853
+  LPIPS = 0.01699
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=102.49986, Num. of GS=60878
+  [interpolate set (mode=time)] Test FPS=96.51574, Num. of GS=60878
+  [test set (mode=render, with deform)] Deform rendering speed: 6.92 it/s
+  [pass 2] Deform rendering speed: 6.80 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	18m41.104s
+  user	18m52.528s
+  sys	1m21.369s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 4935 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w1.0_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=1.0
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.9880
+  SSIM  = 0.9857
+  LPIPS = 0.01637
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=102.42682, Num. of GS=60413
+  [interpolate set (mode=time)] Test FPS=95.70574, Num. of GS=60413
+  [test set (mode=render, with deform)] Deform rendering speed: 6.85 it/s
+  [pass 2] Deform rendering speed: 6.72 it/s
+  [pass 4] Deform rendering speed: 8.86 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	18m36.223s
+  user	18m47.000s
+  sys	1m21.579s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5615 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w1000_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=1000
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 35.1781
+  SSIM  = 0.9802
+  LPIPS = 0.02570
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=170.93265, Num. of GS=36556
+  [interpolate set (mode=time)] Test FPS=160.04314, Num. of GS=36556
+  [test set (mode=render, with deform)] Deform rendering speed: 6.98 it/s
+  [pass 2] Deform rendering speed: 6.70 it/s
+  [pass 4] Deform rendering speed: 8.79 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	14m28.285s
+  user	14m41.020s
+  sys	1m18.196s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 4671 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w100_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=100
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.6154
+  SSIM  = 0.9850
+  LPIPS = 0.01895
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=163.80040, Num. of GS=43776
+  [interpolate set (mode=time)] Test FPS=156.76906, Num. of GS=43776
+  [test set (mode=render, with deform)] Deform rendering speed: 6.52 it/s
+  [pass 2] Deform rendering speed: 6.35 it/s
+  [pass 4] Deform rendering speed: 8.27 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	15m41.445s
+  user	15m54.929s
+  sys	1m20.262s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5929 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w20_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=20
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.5756
+  SSIM  = 0.9849
+  LPIPS = 0.01797
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=136.16162, Num. of GS=52345
+  [interpolate set (mode=time)] Test FPS=134.30168, Num. of GS=52345
+  [test set (mode=render, with deform)] Deform rendering speed: 6.74 it/s
+  [pass 2] Deform rendering speed: 6.65 it/s
+  [pass 4] Deform rendering speed: 8.55 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	17m31.496s
+  user	17m45.044s
+  sys	1m21.847s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5787 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w5000
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=5000
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 27.1777
+  SSIM  = 0.9264
+  LPIPS = 0.08979
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=143.78563, Num. of GS=42505
+  [interpolate set (mode=time)] Test FPS=135.35777, Num. of GS=42505
+  [test set (mode=render, with deform)] Deform rendering speed: 6.55 it/s
+  [pass 2] Deform rendering speed: 142.42 it/s
+  [pass 4] Deform rendering speed: 6.39 it/s
+  [pass 6] Deform rendering speed: 8.62 it/s
+  [pass 8] Deform rendering speed: 7.64 it/s
+  [pass 10] Deform rendering speed: 6.52 it/s
+  [pass 12] Deform rendering speed: 6.39 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	16m22.989s
+  user	16m38.237s
+  sys	1m17.536s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5507 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_mse_w50_no_detach
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=mse
+  lambda_aiap=50
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=True
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 36.4573
+  SSIM  = 0.9849
+  LPIPS = 0.01796
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=127.04440, Num. of GS=46971
+  [interpolate set (mode=time)] Test FPS=120.54745, Num. of GS=46971
+  [test set (mode=render, with deform)] Deform rendering speed: 6.55 it/s
+  [pass 2] Deform rendering speed: 6.39 it/s
+  [pass 4] Deform rendering speed: 8.69 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	16m42.992s
+  user	16m57.142s
+  sys	1m22.002s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5543 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_rel_w0.001
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=relative
+  lambda_aiap=0.001
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 33.1311
+  SSIM  = 0.9719
+  LPIPS = 0.03374
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=163.68681, Num. of GS=38471
+  [interpolate set (mode=time)] Test FPS=153.63188, Num. of GS=38471
+  [test set (mode=render, with deform)] Deform rendering speed: 6.45 it/s
+  [pass 2] Deform rendering speed: 6.37 it/s
+  [pass 4] Deform rendering speed: 8.17 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	14m46.585s
+  user	15m0.259s
+  sys	1m20.601s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5901 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_rel_w0.1
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=relative
+  lambda_aiap=0.1
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 21.8233
+  SSIM  = 0.8891
+  LPIPS = 0.11052
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  [test set (mode=render)] Test FPS=223.71116, Num. of GS=22939
+  [interpolate set (mode=time)] Test FPS=211.58633, Num. of GS=22939
+  [test set (mode=render, with deform)] Deform rendering speed: 5.55 it/s
+  [pass 2] Deform rendering speed: 221.03 it/s
+  [pass 4] Deform rendering speed: 5.57 it/s
+  [pass 6] Deform rendering speed: 6.67 it/s
+  [pass 8] Deform rendering speed: 6.70 it/s
+
+--- Training Time (terminal_log.txt) ---
+  real	12m0.733s
+  user	12m29.071s
+  sys	0m29.428s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5679 MiB
+
+========================================================================================================================
+EXPERIMENT: hook_aiap_rel_w1.0
+========================================================================================================================
+
+--- Parameters (inferred from folder name) ---
+  aiap_mode=relative
+  lambda_aiap=1.0
+  knn_k=6
+  aiap_start_iter=3000
+  aiap_no_detach=False
+
+--- Quality Metrics (results.json) ---
+  PSNR  = 21.2863
+  SSIM  = 0.8831
+  LPIPS = 0.12529
+
+--- FPS & Gaussian Count (render_log.txt) ---
+  render_log.txt NOT FOUND
+  Gaussian count (from PLY): 19456
+
+--- Training Time (terminal_log.txt) ---
+  real	14m22.056s
+  user	14m58.335s
+  sys	1m21.528s
+
+--- VRAM Peak (vram_log.csv) ---
+  VRAM peak = 5765 MiB
