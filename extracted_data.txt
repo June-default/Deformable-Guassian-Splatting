@@ -1,0 +1,91 @@
+========================================
+Deformable 3D Gaussians - Baseline实验数据汇总
+========================================
+
+数据集1: standup
+----------------------------------------
+评估指标 (results.json):
+  - PSNR: 43.56028366088867
+  - SSIM: 0.9940841794013977
+  - LPIPS: 0.008470328524708748
+
+训练时间 (terminal_log.txt):
+  - Real time: 12m12.520s
+  - User time: 12m26.377s
+  - Sys time: 1m26.616s
+
+显存占用 (vram_log.csv):
+  - 峰值显存: 6471 MiB
+
+渲染性能 (render_log.txt):
+  - 测试集渲染 FPS: 228.14456
+  - 测试集 Gaussian 数量: 27425
+  - 插值序列渲染 FPS: 218.20558
+  - 插值序列 Gaussian 数量: 27425
+
+
+数据集2: jumpingjacks
+----------------------------------------
+评估指标 (results.json):
+  - PSNR: 37.61716842651367
+  - SSIM: 0.9894430041313171
+  - LPIPS: 0.013896428048610687
+
+训练时间 (terminal_log.txt):
+  - Real time: 12m52.589s
+  - User time: 13m9.267s
+  - Sys time: 1m33.691s
+
+显存占用 (vram_log.csv):
+  - 峰值显存: 6973 MiB
+
+渲染性能 (render_log.txt):
+  - 测试集渲染 FPS: 219.79234
+  - 测试集 Gaussian 数量: 31468
+  - 插值序列渲染 FPS: 206.27184
+  - 插值序列 Gaussian 数量: 31468
+
+
+数据集3: hook
+----------------------------------------
+评估指标 (results.json):
+  - PSNR: 36.842010498046875
+  - SSIM: 0.985436737537384
+  - LPIPS: 0.01664401963353157
+
+训练时间 (terminal_log.txt):
+  - Real time: 18m37.969s
+  - User time: 18m48.335s
+  - Sys time: 1m24.538s
+
+显存占用 (vram_log.csv):
+  - 峰值显存: 5915 MiB
+
+渲染性能 (render_log.txt):
+  - 测试集渲染 FPS: 120.99040
+  - 测试集 Gaussian 数量: 60993
+  - 插值序列渲染 FPS: 116.75948
+  - 插值序列 Gaussian 数量: 60993
+
+
+========================================
+数据说明
+========================================
+
+1. 评估指标:
+   - PSNR (Peak Signal-to-Noise Ratio): 峰值信噪比，越高越好
+   - SSIM (Structural Similarity Index): 结构相似性指数，范围0-1，越高越好
+   - LPIPS (Learned Perceptual Image Patch Similarity): 感知相似度，越低越好
+
+2. 训练时间:
+   - Real time: 实际墙钟时间
+   - User time: 用户态CPU时间
+   - Sys time: 内核态CPU时间
+
+3. 显存占用:
+   - 峰值显存: 训练过程中GPU显存使用的最大值
+
+4. 渲染性能:
+   - FPS: 每秒渲染帧数，越高越好
+   - Gaussian数量: 场景中3D高斯的数量
+   - 每个数据集有两组渲染数据：测试集渲染和插值序列渲染

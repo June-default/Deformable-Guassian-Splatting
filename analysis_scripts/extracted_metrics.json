@@ -1,0 +1,59 @@
+{
+  "baseline_standup": {
+    "quality": {
+      "PSNR": 43.56028366088867,
+      "SSIM": 0.9940841794013977,
+      "LPIPS": 0.008470328524708748
+    },
+    "training": {
+      "real_time": "12m12.520s",
+      "user_time": "12m26.377s",
+      "sys_time": "1m26.616s"
+    },
+    "vram_peak_mib": 6471,
+    "rendering": {
+      "test_fps": 228.14456,
+      "test_gaussians": 27425,
+      "interp_fps": 218.20558,
+      "interp_gaussians": 27425
+    }
+  },
+  "baseline_jumpingjacks": {
+    "quality": {
+      "PSNR": 37.61716842651367,
+      "SSIM": 0.9894430041313171,
+      "LPIPS": 0.013896428048610687
+    },
+    "training": {
+      "real_time": "12m52.589s",
+      "user_time": "13m9.267s",
+      "sys_time": "1m33.691s"
+    },
+    "vram_peak_mib": 6973,
+    "rendering": {
+      "test_fps": 219.79234,
+      "test_gaussians": 31468,
+      "interp_fps": 206.27184,
+      "interp_gaussians": 31468
+    }
+  },
+  "baseline_hook": {
+    "quality": {
+      "PSNR": 36.842010498046875,
+      "SSIM": 0.985436737537384,
+      "LPIPS": 0.01664401963353157
+    },
+    "training": {
+      "real_time": "18m37.969s",
+      "user_time": "18m48.335s",
+      "sys_time": "1m24.538s"
+    },
+    "vram_peak_mib": 5915,
+    "rendering": {
+      "test_fps": 120.9904,
+      "test_gaussians": 60993,
+      "interp_fps": 116.75948,
+      "interp_gaussians": 60993
+    }
+  }
+}

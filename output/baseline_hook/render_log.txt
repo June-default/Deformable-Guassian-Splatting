@@ -1,0 +1,27 @@
+>>> 开始渲染测试集与插值序列 <<<
+Looking for config file in output/baseline_hook/cfg_args
+Config file found: output/baseline_hook/cfg_args
+Rendering output/baseline_hook
+Loading trained model at iteration 40000 [04/05 13:20:33]
+Found transforms_train.json file, assuming Blender data set! [04/05 13:20:33]
+Reading Training Transforms [04/05 13:20:33]
+Reading Test Transforms [04/05 13:20:37]
+Loading Training Cameras [04/05 13:20:38]
+Loading Test Cameras [04/05 13:20:41]
+Rendering progress: 100%|██████████| 100/100 [00:15<00:00,  6.30it/s]
+Rendering progress: 100%|██████████| 100/100 [00:00<00:00, 120.04it/s]
+Test FPS: 120.99040, Num. of GS: 60993 [04/05 13:20:58]
+Rendering progress: 100%|██████████| 20/20 [00:03<00:00,  6.17it/s]
+Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 116.19it/s]
+Test FPS: 116.75948, Num. of GS: 60993 [04/05 13:21:02]
+Looking for config file in output/baseline_hook/cfg_args
+Config file found: output/baseline_hook/cfg_args
+Rendering output/baseline_hook
+Loading trained model at iteration 40000 [04/05 13:21:04]
+Found transforms_train.json file, assuming Blender data set! [04/05 13:21:04]
+Reading Training Transforms [04/05 13:21:04]
+Reading Test Transforms [04/05 13:21:08]
+Loading Training Cameras [04/05 13:21:09]
+Loading Test Cameras [04/05 13:21:12]
+Rendering progress: 100%|█████████████████████████████| 150/150 [00:17<00:00,  8.63it/s]
+Rendering progress: 100%|█████████████████████████████| 150/150 [00:16<00:00,  8.83it/s]

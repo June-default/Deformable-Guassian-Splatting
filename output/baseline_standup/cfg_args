@@ -1,0 +1,1 @@
+Namespace(data_device='cuda', eval=True, images='images', is_6dof=False, is_blender=True, load2gpu_on_the_fly=False, model_path='output/baseline_standup', resolution=-1, sh_degree=3, source_path='/root/autodl-tmp/D-NeRF/standup', white_background=False)

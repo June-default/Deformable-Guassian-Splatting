@@ -1,0 +1,27 @@
+>>> 开始渲染测试集与插值序列 <<<
+Looking for config file in output/baseline_standup/cfg_args
+Config file found: output/baseline_standup/cfg_args
+Rendering output/baseline_standup
+Loading trained model at iteration 40000 [04/05 10:54:24]
+Found transforms_train.json file, assuming Blender data set! [04/05 10:54:24]
+Reading Training Transforms [04/05 10:54:24]
+Reading Test Transforms [04/05 10:54:31]
+Loading Training Cameras [04/05 10:54:31]
+Loading Test Cameras [04/05 10:54:35]
+Rendering progress: 100%|██████████| 150/150 [00:18<00:00,  7.99it/s]
+Rendering progress: 100%|██████████| 150/150 [00:00<00:00, 225.35it/s]
+Test FPS: 228.14456, Num. of GS: 27425 [04/05 10:54:55]
+Rendering progress: 100%|██████████| 20/20 [00:02<00:00,  7.54it/s]
+Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 215.36it/s]
+Test FPS: 218.20558, Num. of GS: 27425 [04/05 10:54:58]
+Looking for config file in output/baseline_standup/cfg_args
+Config file found: output/baseline_standup/cfg_args
+Rendering output/baseline_standup
+Loading trained model at iteration 40000 [04/05 10:55:00]
+Found transforms_train.json file, assuming Blender data set! [04/05 10:55:00]
+Reading Training Transforms [04/05 10:55:00]
+Reading Test Transforms [04/05 10:55:05]
+Loading Training Cameras [04/05 10:55:06]
+Loading Test Cameras [04/05 10:55:10]
+Rendering progress: 100%|███████████████████████████████████████████████████████████████████████████| 150/150 [00:15<00:00,  9.85it/s]
+Rendering progress: 100%|███████████████████████████████████████████████████████████████████████████| 150/150 [00:14<00:00, 10.61it/s]

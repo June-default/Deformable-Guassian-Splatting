@@ -1,0 +1,27 @@
+>>> 开始渲染测试集与插值序列 <<<
+Looking for config file in output/baseline_jumpingjacks/cfg_args
+Config file found: output/baseline_jumpingjacks/cfg_args
+Rendering output/baseline_jumpingjacks
+Loading trained model at iteration 40000 [04/05 11:25:32]
+Found transforms_train.json file, assuming Blender data set! [04/05 11:25:32]
+Reading Training Transforms [04/05 11:25:32]
+Reading Test Transforms [04/05 11:25:40]
+Loading Training Cameras [04/05 11:25:41]
+Loading Test Cameras [04/05 11:25:45]
+Rendering progress: 100%|██████████| 200/200 [00:25<00:00,  7.76it/s]
+Rendering progress: 100%|██████████| 200/200 [00:00<00:00, 217.59it/s]
+Test FPS: 219.79234, Num. of GS: 31468 [04/05 11:26:11]
+Rendering progress: 100%|██████████| 20/20 [00:02<00:00,  8.20it/s]
+Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 204.11it/s]
+Test FPS: 206.27184, Num. of GS: 31468 [04/05 11:26:14]
+Looking for config file in output/baseline_jumpingjacks/cfg_args
+Config file found: output/baseline_jumpingjacks/cfg_args
+Rendering output/baseline_jumpingjacks
+Loading trained model at iteration 40000 [04/05 11:26:16]
+Found transforms_train.json file, assuming Blender data set! [04/05 11:26:16]
+Reading Training Transforms [04/05 11:26:16]
+Reading Test Transforms [04/05 11:26:24]
+Loading Training Cameras [04/05 11:26:25]
+Loading Test Cameras [04/05 11:26:28]
+Rendering progress: 100%|███████████████████████████████████████████████████████████████████████████| 150/150 [00:13<00:00, 11.16it/s]
+Rendering progress: 100%|███████████████████████████████████████████████████████████████████████████| 150/150 [00:12<00:00, 12.13it/s]

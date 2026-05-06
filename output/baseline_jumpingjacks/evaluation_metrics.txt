@@ -1,0 +1,14 @@
+/root/miniconda3/envs/gs/lib/python3.7/site-packages/torchvision/models/_utils.py:209: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  f"The parameter '{pretrained_param}' is deprecated since 0.13 and may be removed in the future, "
+/root/miniconda3/envs/gs/lib/python3.7/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /root/miniconda3/envs/gs/lib/python3.7/site-packages/lpips/weights/v0.1/vgg.pth
+
+Scene: output/baseline_jumpingjacks
+Method: ours_40000
+Metric evaluation progress:   0%|          | 0/20 [00:00<?, ?it/s]Metric evaluation progress:   5%|▌         | 1/20 [00:02<00:43,  2.29s/it]Metric evaluation progress:  20%|██        | 4/20 [00:02<00:07,  2.13it/s]Metric evaluation progress:  35%|███▌      | 7/20 [00:02<00:03,  4.14it/s]Metric evaluation progress:  50%|█████     | 10/20 [00:02<00:01,  6.44it/s]Metric evaluation progress:  65%|██████▌   | 13/20 [00:02<00:00,  8.90it/s]Metric evaluation progress:  80%|████████  | 16/20 [00:02<00:00, 11.38it/s]Metric evaluation progress:  95%|█████████▌| 19/20 [00:03<00:00, 13.74it/s]Metric evaluation progress: 100%|██████████| 20/20 [00:03<00:00,  6.42it/s]
+  SSIM :    0.9894430
+  PSNR :   37.6171684
+  LPIPS:    0.0138964
+
